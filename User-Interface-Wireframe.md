@@ -1,1 +1,1 @@
-![UI wireframe](www.ghostmonk.com/ui.png)
+![UI wireframe](http://ghostmonk.com/ui.png)
